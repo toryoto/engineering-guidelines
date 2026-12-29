@@ -12,7 +12,7 @@ AI エージェントが実装する場合も、人間が実装する場合と�
 
 | ガイドライン | 内容 |
 | --- | --- |
-| [コーディングガイドライン](./coding-guidelines.md) | 読みやすく保守しやすいコードを書くための、詳細実装のルール |
+| [コーディングガイドライン](./guidelines/coding-guidelines.md) | 読みやすく保守しやすいコードを書くための、詳細実装のルール |
 
 ## 使い方
 
@@ -20,7 +20,7 @@ AI エージェントが実装する場合も、人間が実装する場合と�
 
 ```bash
 mkdir -p ~/.claude/rules
-cp coding-guidelines.md ~/.claude/rules/
+cp guidelines/coding-guidelines.md ~/.claude/rules/
 ```
 
 ## 開発
