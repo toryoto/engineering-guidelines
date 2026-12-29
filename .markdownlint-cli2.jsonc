@@ -1,0 +1,9 @@
+{
+  "config": {
+    "default": true,
+    // 日本語の本文は 80 文字制限だとほぼ全行が対象になる
+    "MD013": false
+  },
+  "globs": ["**/*.md"],
+  "ignores": ["node_modules/**"]
+}

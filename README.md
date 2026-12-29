@@ -22,3 +22,12 @@ AI エージェントが実装する場合も、人間が実装する場合と�
 mkdir -p ~/.claude/rules
 cp coding-guidelines.md ~/.claude/rules/
 ```
+
+## 開発
+
+Markdown の検査には markdownlint を使う。
+
+```bash
+npm ci
+npm run lint:md
+```
